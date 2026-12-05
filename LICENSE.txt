@@ -1,0 +1,37 @@
+Все права защищены (All Rights Reserved)
+
+Copyright (c) 2026 Калабаев Булат
+
+Данный репозиторий и всё его содержимое (включая демонстрационный файл, исходный код,
+дизайн интерфейса, документацию и используемые в них данные) предоставлены исключительно
+для ознакомления в портфолио.
+
+Никакая часть данного репозитория не может быть скопирована, изменена, распространена,
+опубликована, использована для создания производных произведений или использована в
+коммерческих либо иных целях без предварительного письменного разрешения правообладателя.
+
+Разрешается только просмотр содержимого репозитория в ознакомительных целях (например,
+в рамках оценки портфолио).
+
+Все данные в демонстрационной версии являются синтетическими (вымышленными) и не
+представляют собой реальную информацию о каких-либо лицах, организациях или делах.
+
+---
+
+All Rights Reserved
+
+Copyright (c) 2026 Kalabayev Bulat
+
+This repository and all of its contents (including the demo file, source code, interface
+design, documentation, and any data used within them) are provided for portfolio review
+purposes only.
+
+No part of this repository may be copied, modified, distributed, published, used to
+create derivative works, or used for commercial or any other purpose without prior
+written permission from the copyright holder.
+
+Viewing the contents of this repository for evaluation purposes (e.g., portfolio review)
+is permitted.
+
+All data in the demo version is synthetic (fictional) and does not represent real
+information about any person, organization, or case.
